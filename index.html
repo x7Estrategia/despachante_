@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despachante Dinâmica - Documentação Veicular Rápida</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Lato&display=swap" rel="stylesheet">
+    <style>
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .testimonial-slider {
+            scroll-behavior: smooth;
+        }
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Oswald', sans-serif;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+<!-- Navbar -->
+    <nav class="fixed w-full bg-[#0D1B2A] text-white z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-3 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center justify-between w-full md:w-auto">
+                <img src="https://i.postimg.cc/7ZJJRmHC/Logo-Despachante-Din-mica-1.png" alt="Logo Despachante Dinâmica" class="h-16">
+                <button class="md:hidden focus:outline-none text-white">
+                    <i data-feather="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+            <div class="hidden md:flex space-x-8 justify-center">
+                <a href="#" class="hover:text-orange-400 transition">Início</a>
+                <a href="#historia" class="hover:text-orange-400 transition">Nossa História</a>
+                <a href="#servicos" class="hover:text-orange-400 transition">Serviços</a>
+                <a href="#depoimentos" class="hover:text-orange-400 transition">Depoimentos</a>
+                <a href="#noticias" class="hover:text-orange-400 transition">Notícias</a>
+                <a href="#contato" class="hover:text-orange-400 transition">Contato</a>
+</div>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="https://wa.me/5516981762639" class="text-white hover:text-green-400 transition">
+                    <i data-feather="message-circle" class="w-6 h-6"></i>
+                </a>
+                <a href="https://instagram.com/despachantedinamicarp" class="text-white hover:text-pink-400 transition">
+                    <i data-feather="instagram" class="w-6 h-6"></i>
+                </a>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="md:hidden w-full mt-4 bg-[#0D1B2A] rounded-lg shadow-lg hidden" id="mobile-menu">
+                <div class="flex flex-col space-y-4 p-4">
+                    <a href="#" class="hover:text-orange-400 transition">Início</a>
+                    <a href="#historia" class="hover:text-orange-400 transition">Nossa História</a>
+                    <a href="#servicos" class="hover:text-orange-400 transition">Serviços</a>
+                    <a href="#depoimentos" class="hover:text-orange-400 transition">Depoimentos</a>
+                    <a href="#noticias" class="hover:text-orange-400 transition">Notícias</a>
+                    <a href="#contato" class="hover:text-orange-400 transition">Contato</a>
+<div class="flex items-center space-x-4 pt-4">
+                        <a href="https://wa.me/5516981762639" class="text-white hover:text-green-400 transition">
+                            <i data-feather="message-circle" class="w-6 h-6"></i>
+                        </a>
+                        <a href="https://instagram.com/despachantedinamicarp" class="text-white hover:text-pink-400 transition">
+                            <i data-feather="instagram" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+<!-- Hero Section -->
+    <section id="hero" class="relative min-h-[85vh] flex items-center pt-20">
+        <div class="absolute inset-0 bg-black/50 z-10 hovered-element"></div>
+<div class="absolute inset-0 bg-[url('https://i.postimg.cc/9fp5NVN0/Whats-App-Image-2025-10-20-at-08-23-15.jpg')] bg-cover bg-center" style="background-position: center 20%;"></div>
+<div class="container mx-auto px-6 relative z-20 text-center text-white flex flex-col justify-center items-center" style="height: 85vh; padding-top: 180px;">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Confiança e agilidade em cada processo.</h1>
+<p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto italic">Soluções rápidas e seguras em documentação veicular.</p>
+</div>
+</section>
+<!-- Nossa História -->
+    <section id="historia" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Nossa História</h2>
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="md:w-1/2">
+                    <img src="https://i.postimg.cc/Z5vvQVb3/Whats-App-Image-2025-10-04-at-12-03-34-1.jpg" alt="História Despachante Dinâmica" class="w-full h-auto rounded-lg shadow-lg">
+                </div>
+        <div class="md:w-1/2">
+                    <div class="space-y-6">
+                        <p class="text-gray-700 leading-relaxed text-justify">Fundado em 1982 por Joaquim Francisco Marques, o Despachante Dinâmica começou suas atividades em Ribeirão Preto, especializado em documentação veicular.</p>
+                        <p class="text-gray-700 leading-relaxed text-justify">Desde o início destacou-se pelo atendimento personalizado, seguro e eficiente, conquistando credibilidade e tornando-se referência no setor.</p>
+                        <p class="text-gray-700 leading-relaxed text-justify">Com o tempo superou o desafio da informatização, investindo em tecnologia e capacitação para modernizar os serviços e manter a excelência.</p>
+                        <p class="text-gray-700 leading-relaxed text-justify">Hoje, com mais de 40 anos de atuação, aliado ao seu sucessor Daniel Francisco Marques e a uma equipe altamente qualificada, o Despachante Dinâmica atende mais de 150 revendas de veículos na região, além de empresas de diversos segmentos e clientes diretos, mantendo o compromisso com qualidade e satisfação e dando continuidade ao legado.</p>
+                    </div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
+                        <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 flex flex-col justify-center" style="min-height: 200px;">
+                            <h3 class="text-2xl font-bold mb-4 text-orange-500 text-center">Nossa Missão</h3>
+                            <p class="text-gray-700 text-justify">Oferecer soluções ágeis, seguras e confiáveis em documentação veicular, garantindo tranquilidade e praticidade a nossos clientes em todas as etapas do processo.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 flex flex-col justify-center" style="min-height: 200px;">
+                            <h3 class="text-2xl font-bold mb-4 text-orange-500 text-center">Visão</h3>
+                            <p class="text-gray-700 text-justify">Ser referência nacional em despachante veicular, reconhecido pela excelência, agilidade e confiança na gestão de documentação automotiva.</p>
+                        </div>
+<div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 col-span-1 md:col-span-2 flex flex-col justify-center" style="min-height: 200px;">
+                            <h3 class="text-2xl font-bold mb-4 text-orange-500 text-center">Valores</h3>
+                            <ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <li class="flex items-center">
+<i data-feather="check-circle" class="text-green-500 mr-2"></i>
+<span class="text-gray-700">Ética</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                                    <span class="text-gray-700">Agilidade</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                                    <span class="text-gray-700">Atendimento humanizado</span>
+                                </li>
+<li class="flex items-center">
+                                    <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                                    <span class="text-gray-700">Inovação constante</span>
+                                </li>
+                            </ul>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Serviços -->
+    <section id="servicos" class="py-20 bg-gray-50">
+<div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Nossos Serviços</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Transferência de Propriedade -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 text-center" style="opacity: 1; transform: translateY(0px);">
+                    <img src="https://detran.ba/wp-content/uploads/2014/04/Transferencia-de-propriedade-do-Veiculo-ou-Transferencia-de-municipio-1024x683.jpg" alt="Transferência de Propriedade" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">Transferência de Propriedade</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Regularize a troca de dono do veículo com rapidez e segurança total, evitando multas e pendências.</p>
+<div class="flex justify-center">
+                        <a href="https://wa.me/5516981762639" class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    </div>
+                </div>
+
+                <!-- Emissão ATPVE -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 relative text-center" style="opacity: 1; transform: translateY(0px);">
+                    <span class="absolute top-0 right-0 bg-orange-500 text-white text-xs font-bold px-2 py-1 rounded-bl-lg">+ Procurado</span>
+                    <img src="https://www.azulseguros.com.br/wp-content/uploads/2021/03/0001-3.jpg" alt="Emissão ATPVE" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">Emissão ATPVE</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Gere o recibo oficial da venda do veículo em minutos, com validade legal e acompanhamento completo.</p>
+<div class="flex justify-center">
+                        <a href="https://wa.me/5516981762639" class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    </div>
+                </div>
+                <!-- Licenciamento -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 text-center" style="opacity: 1; transform: translateY(0px);">
+                    <img src="https://cloudfront-us-east-1.images.arcpublishing.com/estadao/XYGWBX4GT5PNXOD3QX645Y7RTQ.jpg" alt="Licenciamento" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">Licenciamento</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Realize o licenciamento anual sem burocracia.<br>Nossa equipe especializada cuida de todo o processo, do início até a liberação do documento.</p>
+<div class="flex justify-center">
+                        <a href="https://wa.me/5516981762639" class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    </div>
+                </div>
+<!-- 1º Emplacamento -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 text-center" style="opacity: 1; transform: translateY(0px);">
+                    <img src="https://starprimeassessoria.com.br/images/primeiro-emplacamento.jpg" alt="1º Emplacamento" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">1º Emplacamento</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Garanta a placa Mercosul do seu veículo novo, com todo o trâmite legal feito por profissionais experientes.</p>
+<div class="flex justify-center">
+                        <a href="https://wa.me/5516981762639" class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    </div>
+                </div>
+
+                <!-- 2ª Via CRV -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 text-center" style="opacity: 1; transform: translateY(0px);">
+                    <img src="https://detran.ba/wp-content/uploads/2014/04/Segunda-Via-do-CRVl.jpg" alt="2ª Via CRV" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">2ª Via CRV</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Reemita o documento original em casos de extravio, perda ou danificação, de forma rápida e segura.</p>
+<div class="flex justify-center">
+                        <a href="https://wa.me/5516981762639" class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    </div>
+                </div>
+
+                <!-- Remarcação de Chassi -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 text-center" style="opacity: 1; transform: translateY(0px);">
+                    <img src="https://www.alternativaremarcadora.com.br/images/remarcacao-de-chassi.png" alt="Remarcação de Chassi" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">Remarcação de Chassi</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Corrija o número do chassi com segurança técnica e aprovação do Detran, evitando futuras complicações.</p>
+<div class="flex justify-center">
+                        <a href="https://wa.me/5516981762639" class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    </div>
+                </div>
+
+                <!-- Regularização de Motor -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 text-center" style="opacity: 1; transform: translateY(0px);">
+                    <img src="https://www.edkardespachantes.com.br/blog/wp-content/uploads/2025/05/1738.jpg" alt="Regularização de Motor" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">Regularização de Motor</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Atualize o registro do motor após substituições, garantindo que o veículo esteja totalmente regularizado.</p>
+<div class="flex justify-center">
+                        <a href="https://wa.me/5516981762639" class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    </div>
+                </div>
+
+                <!-- Alteração de Características -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 text-center" style="opacity: 1; transform: translateY(0px);">
+                    <img src="https://detran.blog.br/wp-content/uploads/alterar-caracterisca-veiculo-detran.jpg" alt="Alteração de Características" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">Alteração de Características</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Legalize modificações no veículo (cor, combustível, estrutura ou acessórios) e mantenha tudo em conformidade.</p>
+<div class="flex justify-center">
+                        <a href="https://wa.me/5516981762639" class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    </div>
+                </div>
+
+                <!-- Inclusão ANTT -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 text-center" style="opacity: 1; transform: translateY(0px);">
+                    <img src="https://sintropar.com.br/wt_admin/uploads/1542802279_antt2.png" alt="Inclusão ANTT" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">Inclusão ANTT</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Registro essencial para transporte de cargas e operações rodoviárias em todo o território nacional.</p>
+<div class="flex justify-center">
+                        <a href="https://wa.me/5516981762639" class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    </div>
+                </div>
+
+                <!-- Certificado Digital -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition duration-300 text-center" style="opacity: 1; transform: translateY(0px);">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeIM7Gp10R3u-OY-63i6uW-q1MThzQfroiuA&s" alt="Certificado Digital" class="w-full h-48 object-cover rounded-t-lg mb-4">
+                    <h4 class="text-xl font-bold mb-3">Certificado Digital</h4>
+                    <p class="text-gray-600 mb-4 text-justify">Obtenha certificados A1 e A3 com validade jurídica, essenciais para assinaturas eletrônicas e uso corporativo.</p>
+<div class="flex justify-center">
+                        <button class="text-orange-500 font-semibold flex items-center">Saiba mais <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right ml-2 w-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></button>
+                    </div>
+                </div>
+</div>
+        </div>
+<!-- Nosso Foco -->
+    <section class="py-20 bg-white text-[#1E3A8A]">
+<div class="container mx-auto px-6 text-center">
+<h2 class="text-3xl md:text-4xl font-bold mb-8">Nosso Foco</h2>
+            <p class="text-xl max-w-3xl mx-auto text-justify" style="font-family: 'Lato', sans-serif;">Com mais de 40 anos de experiência, atendemos mais de 150 empresas em Ribeirão Preto e região, incluindo lojas de revenda de veículos e outros segmentos do mercado. Nosso foco é oferecer soluções completas, ágeis e personalizadas que aceleram a venda, a entrega e o crescimento dos negócios de cada parceiro.</p>
+</div>
+    </section>
+<!-- Depoimentos -->
+    <section id="depoimentos" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Depoimentos</h2>
+<div class="relative">
+                <div class="testimonial-slider flex overflow-x-auto pb-6 scrollbar-hide space-x-6">
+                    <!-- Depoimento 1 -->
+                    <div class="flex-shrink-0 w-80 bg-white p-6 rounded-lg shadow-md">
+<div class="flex items-center mb-4">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-user text-blue-600"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Cliente Satisfeito</h4>
+                                <div class="flex text-yellow-400">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">"Atendimento rápido, confiável e muito atencioso. Resolvi tudo em um dia."</p>
+</div>
+<!-- Depoimento 2 -->
+                    <div class="flex-shrink-0 w-80 bg-blue-100 p-6 rounded-lg shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-white p-2 rounded-full mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-user text-blue-600"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Cliente Satisfeito</h4>
+                                <div class="flex text-yellow-400">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">"Despachante Dinâmica superou minhas expectativas. Equipe nota 10!"</p>
+</div>
+<!-- Depoimento 3 -->
+                    <div class="flex-shrink-0 w-80 bg-white p-6 rounded-lg shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-user text-blue-600"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Cliente Satisfeito</h4>
+                                <div class="flex text-yellow-400">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">"Documentação pronta em horas. Atendimento ágil e profissional."</p>
+</div>
+<!-- Depoimento 4 -->
+                    <div class="flex-shrink-0 w-80 bg-blue-100 p-6 rounded-lg shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-white p-2 rounded-full mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-user text-blue-600"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Cliente Satisfeito</h4>
+                                <div class="flex text-yellow-400">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">"Fui muito bem atendido, sem burocracia. Recomendo de olhos fechados."</p>
+</div>
+<!-- Depoimento 5 -->
+                    <div class="flex-shrink-0 w-80 bg-white p-6 rounded-lg shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-user text-blue-600"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Cliente Satisfeito</h4>
+                                <div class="flex text-yellow-400">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star w-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">"Melhor despachante de Ribeirão! Atendimento impecável."</p>
+</div>
+</div>
+            </div>
+        </div>
+    </section>
+<!-- Diferenciais -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Nossos Diferenciais</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-lg shadow-sm border border-gray-100 text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-award text-blue-600"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">40+ Anos de Experiência</h3>
+                    <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">Tradição que se traduz em confiança e excelência, atendendo gerações com o mesmo padrão de qualidade.</p>
+</div>
+<div class="bg-gray-50 p-8 rounded-lg shadow-sm border border-gray-100 text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-clock text-blue-600"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Atendimento Rápido</h3>
+                    <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">Processos otimizados que garantem solução no menor tempo possível, com eficiência e qualidade.</p>
+</div>
+<div class="bg-gray-50 p-8 rounded-lg shadow-sm border border-gray-100 text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-dollar-sign text-blue-600"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Valores Acessíveis</h3>
+                    <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">Política de preços justos que surpreende positivamente cada cliente atendido, sem surpresas.</p>
+</div>
+<div class="bg-gray-50 p-8 rounded-lg shadow-sm border border-gray-100 text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-credit-card text-blue-600"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Parcelamento em 18x</h3>
+                    <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">Facilite o pagamento e continue em dia com suas obrigações, com condições exclusivas.</p>
+</div>
+<div class="bg-gray-50 p-8 rounded-lg shadow-sm border border-gray-100 text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-thumbs-up text-blue-600"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Reconhecimento</h3>
+                    <p class="text-gray-600 text-justify" style="font-family: 'Lato', sans-serif;">Mais de 150 parceiras ativas confiam diariamente em nossos serviços, agilidade e qualidade. Cada relacionamento é construído com transparência, comprometimento e resultados que fortalecem nossa credibilidade no mercado.</p>
+</div>
+</div>
+        </div>
+    </section>
+<!-- Notícias -->
+    <section id="noticias" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Notícias e Dicas</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden text-center">
+                    <img src="https://www.estadao.com.br/resizer/v2/OLNDQWADZJNIDHX72OHGRFWLAI.jpg?quality=80&auth=44f805617692f0bbe9ffd51313455231f3cbc6d1dbb7dbf447d0cccf6f66dbab&width=1262&height=710&smart=true" alt="Notícia 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-orange-500">01/10/2025</span>
+                        <h3 class="text-xl font-bold my-2">Novas regras do Detran para 2026</h3>
+                        <p class="text-gray-600 mb-4 text-justify" style="font-family: 'Lato', sans-serif;">Conheça as mudanças na legislação de trânsito que entram em vigor no próximo ano.</p>
+<div class="flex justify-center">
+                            <a href="#" class="text-blue-600 font-semibold hover:text-blue-800 transition">Leia mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden text-center">
+                    <img src="https://www.cobli.co/wp-content/uploads/2022/11/evitar-multa-scaled.jpg" alt="Notícia 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-orange-500">25/09/2025</span>
+                        <h3 class="text-xl font-bold my-2">Como evitar multas por documentação</h3>
+                        <p class="text-gray-600 mb-4 text-justify" style="font-family: 'Lato', sans-serif;">Dicas essenciais para manter seus documentos em dia e evitar problemas.</p>
+<div class="flex justify-center">
+                            <a href="#" class="text-blue-600 font-semibold hover:text-blue-800 transition">Leia mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden text-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtIM0SKP-5Z-3Myusx45v70044HbzUO_neIg&s" alt="Notícia 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-orange-500">15/09/2025</span>
+                        <h3 class="text-xl font-bold my-2">Importância da vistoria veicular</h3>
+                        <p class="text-gray-600 mb-4 text-justify" style="font-family: 'Lato', sans-serif;">Entenda por que a vistoria periódica é fundamental para a segurança do seu veículo.</p>
+<div class="flex justify-center">
+                            <a href="#" class="text-blue-600 font-semibold hover:text-blue-800 transition">Leia mais</a>
+                        </div>
+                    </div>
+                </div>
+</div>
+        </div>
+    </section>
+<!-- Contato -->
+    <section id="contato" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Localização & Contato</h2>
+<div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <h3 class="text-2xl font-bold mb-6 text-blue-900">Entre em Contato</h3>
+                        <div class="space-y-6">
+                <div class="flex items-start">
+                    <div class="bg-blue-100 p-2 rounded-full mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-map-pin text-blue-600"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+</div>
+                    <div>
+                        <h4 class="font-bold">Endereço</h4>
+                        <p class="text-gray-600" style="font-family: 'Lato', sans-serif;">Rua Luiz Barreto 861 - Campos Eliseos - 14080-090 - Ribeirão Preto</p>
+</div>
+                            </div>
+                <div class="flex items-start">
+                    <div class="bg-blue-100 p-2 rounded-full mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-phone text-blue-600"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">Telefones</h4>
+                        <p class="text-gray-600" style="font-family: 'Lato', sans-serif;">(16) 3961-2188 / (16) 3961-3535</p>
+</div>
+                            </div>
+                <div class="flex items-start">
+                    <div class="bg-blue-100 p-2 rounded-full mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-message-circle text-blue-600"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">WhatsApp</h4>
+                        <a href="https://wa.me/5516981762639" class="text-gray-600 hover:text-blue-600 transition" style="font-family: 'Lato', sans-serif;">(16) 98176-2639</a>
+</div>
+                            </div>
+                <div class="flex items-start">
+                    <div class="bg-blue-100 p-2 rounded-full mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mail text-blue-600"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </div>
+                    <div style="word-wrap: break-word; overflow-wrap: break-word; white-space: normal;">
+                        <h4 class="font-bold">E-mail</h4>
+                        <a href="mailto:despachantedinamicaonline@hotmail.com" class="text-gray-600 hover:text-blue-600 transition" style="font-family: 'Lato', sans-serif;">despachantedinamicaonline@hotmail.com</a>
+</div>
+                            </div>
+                <div class="flex items-start">
+                    <div class="bg-blue-100 p-2 rounded-full mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-instagram text-blue-600"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </div>
+                    <div style="word-wrap: break-word; overflow-wrap: break-word; white-space: normal;">
+                        <h4 class="font-bold">Instagram</h4>
+                        <a href="https://instagram.com/despachantedinamicarp" class="text-gray-600 hover:text-blue-600 transition" style="font-family: 'Lato', sans-serif;">@despachantedinamicarp</a>
+</div>
+                            </div>
+<div class="flex items-start">
+                    <div class="bg-blue-100 p-2 rounded-full mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-clock text-blue-600"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">Horário de Funcionamento</h4>
+                        <p class="text-gray-600" style="font-family: 'Lato', sans-serif;">Seg a Sex: 08h às 18h / Sáb: 09h às 11h</p>
+</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="h-full rounded-lg overflow-hidden shadow-lg">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.451956876951!2d-47.8137119242535!3d-21.16961478050003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94b9bf42e3c3e7e3%3A0x4f6a0b2c5e5e5e5e!2sR.%20Luiz%20Barreto%2C%20861%20-%20Campos%20El%C3%ADseos%2C%20Ribeir%C3%A3o%20Preto%20-%20SP%2C%2014080-090!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="min-height: 400px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Rodapé -->
+    <footer class="bg-[#0D1B2A] text-white py-12">
+<div class="container mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-center mb-8 text-center">
+<div class="mb-6 md:mb-0">
+                    <img src="https://i.postimg.cc/7ZJJRmHC/Logo-Despachante-Din-mica-1.png" alt="Logo Despachante Dinâmica" class="h-24">
+</div>
+<div class="flex flex-wrap justify-center space-x-6">
+                    <a href="#" class="hover:text-orange-400 transition">Início</a>
+                    <a href="#historia" class="hover:text-orange-400 transition">Nossa História</a>
+                    <a href="#servicos" class="hover:text-orange-400 transition">Serviços</a>
+                    <a href="#depoimentos" class="hover:text-orange-400 transition">Depoimentos</a>
+                    <a href="#noticias" class="hover:text-orange-400 transition">Notícias</a>
+                    <a href="#contato" class="hover:text-orange-400 transition">Contato</a>
+</div>
+            </div>
+            <div class="border-t border-blue-800 pt-8 text-center mx-auto">
+                <p style="font-family: 'Lato', sans-serif;">© 2025 Despachante Dinâmica – Todos os direitos reservados.</p>
+                <p class="mt-2 text-sm text-blue-200" style="font-family: 'Lato', sans-serif;">Site desenvolvido pela X7 Estratégia</p>
+            </div>
+</div>
+    </footer>
+<!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5516981762639" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition z-50 flex items-center justify-center">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-message-circle w-6 h-6"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+    </a>
+<script>
+        feather.replace();
+        
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuButton = document.querySelector('nav button');
+            const mobileMenu = document.getElementById('mobile-menu');
+menuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Close menu when clicking outside
+            document.addEventListener('click', function(event) {
+                if (!menuButton.contains(event.target) && !mobileMenu.contains(event.target)) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+            
+            // Simple animation for hero section
+            anime({
+                targets: '#hero h1',
+                translateY: [-50, 0],
+                opacity: [0, 1],
+duration: 1000,
+                easing: 'easeOutExpo'
+            });
+            anime({
+                targets: '#hero p',
+                translateY: [30, 0],
+                opacity: [0, 1],
+duration: 1000,
+                delay: 300,
+                easing: 'easeOutExpo'
+            });
+// Animate service cards on scroll
+            const serviceCards = document.querySelectorAll('.service-card');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+if (entry.isIntersecting) {
+                        anime({
+                            targets: entry.target,
+                            opacity: [0, 1],
+                            translateY: [50, 0],
+                            duration: 800,
+                            easing: 'easeOutExpo'
+                        });
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            serviceCards.forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
